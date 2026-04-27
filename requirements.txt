@@ -1,0 +1,8 @@
+speechrecognition
+pyaudio
+pyttsx3
+psutil
+requests
+textblob
+pillow
+tk
